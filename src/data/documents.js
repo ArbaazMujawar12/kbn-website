@@ -1,0 +1,200 @@
+export const documents = [
+  {
+    "id": 1,
+    "title": "मुला-मुलींचे स्वतंत्र निवासस्थान",
+    "category": "वसतिगृह",
+    "year": null,
+    "type": "PDF",
+    "size": "6.5 MB",
+    "date": null,
+    "url": "/documents/boys-girls-hostel.pdf",
+    "sourceFile": "Boys Girls hostel.pdf"
+  },
+  {
+    "id": 2,
+    "title": "सीसीटीव्ही सुरक्षा व्यवस्था",
+    "category": "सुरक्षा",
+    "year": null,
+    "type": "PDF",
+    "size": "6.5 MB",
+    "date": null,
+    "url": "/documents/cctv.pdf",
+    "sourceFile": "CCTV.pdf"
+  },
+  {
+    "id": 3,
+    "title": "वर्गखोल्या",
+    "category": "शैक्षणिक सुविधा",
+    "year": null,
+    "type": "PDF",
+    "size": "6.7 MB",
+    "date": null,
+    "url": "/documents/classrooms.pdf",
+    "sourceFile": "Classrooms.pdf"
+  },
+  {
+    "id": 4,
+    "title": "संगणक कक्ष",
+    "category": "शैक्षणिक सुविधा",
+    "year": null,
+    "type": "PDF",
+    "size": "6.1 MB",
+    "date": null,
+    "url": "/documents/computer-lab.pdf",
+    "sourceFile": "Computer Lab.pdf"
+  },
+  {
+    "id": 5,
+    "title": "भोजन व निवास सुविधा",
+    "category": "भोजन व निवास",
+    "year": null,
+    "type": "PDF",
+    "size": "6.3 MB",
+    "date": null,
+    "url": "/documents/dinning-table.pdf",
+    "sourceFile": "Dinning table.pdf"
+  },
+  {
+    "id": 6,
+    "title": "अग्निशमन यंत्रणा",
+    "category": "सुरक्षा",
+    "year": null,
+    "type": "PDF",
+    "size": "6.2 MB",
+    "date": null,
+    "url": "/documents/fire-exting.pdf",
+    "sourceFile": "Fire exting.pdf"
+  },
+  {
+    "id": 7,
+    "title": "वस्तिगृह विभागाचे जेवणाचे वेळापत्रक",
+    "category": "भोजन व निवास",
+    "year": null,
+    "type": "PDF",
+    "size": "6.0 MB",
+    "date": null,
+    "url": "/documents/food-time-table.pdf",
+    "sourceFile": "Food Time Table.pdf"
+  },
+  {
+    "id": 8,
+    "title": "संस्थेचे भौगोलिक स्थान",
+    "category": "स्थान",
+    "year": null,
+    "type": "PDF",
+    "size": "5.9 MB",
+    "date": null,
+    "url": "/documents/google-map.pdf",
+    "sourceFile": "Google map.pdf"
+  },
+  {
+    "id": 9,
+    "title": "विद्यार्थ्यांचे वसतिगृह",
+    "category": "वसतिगृह",
+    "year": null,
+    "type": "PDF",
+    "size": "6.3 MB",
+    "date": null,
+    "url": "/documents/hostel.pdf",
+    "sourceFile": "Hostel.pdf"
+  },
+  {
+    "id": 10,
+    "title": "स्वयंपाकगृह व कोठीगृह",
+    "category": "भोजन व निवास",
+    "year": null,
+    "type": "PDF",
+    "size": "6.6 MB",
+    "date": null,
+    "url": "/documents/kitchen-and-storage.pdf",
+    "sourceFile": "Kitchen and storage.pdf"
+  },
+  {
+    "id": 11,
+    "title": "मुख्य गेट व संरक्षक भिंत",
+    "category": "परिसर",
+    "year": null,
+    "type": "PDF",
+    "size": "6.7 MB",
+    "date": null,
+    "url": "/documents/main-gate-wall-compound.pdf",
+    "sourceFile": "Main gate & wall compound.pdf"
+  },
+  {
+    "id": 12,
+    "title": "पालक समिती / पालक बैठक",
+    "category": "उपक्रम",
+    "year": null,
+    "type": "PDF",
+    "size": "6.1 MB",
+    "date": null,
+    "url": "/documents/parents-meeting.pdf",
+    "sourceFile": "Parents meeting.pdf"
+  },
+  {
+    "id": 13,
+    "title": "मुख्याध्यापक कक्ष व वसतिगृह अधीक्षक निवासस्थान",
+    "category": "प्रशासन",
+    "year": null,
+    "type": "PDF",
+    "size": "6.4 MB",
+    "date": null,
+    "url": "/documents/principle-office.pdf",
+    "sourceFile": "Principle office.pdf"
+  },
+  {
+    "id": 14,
+    "title": "शाळेची इमारत",
+    "category": "परिसर",
+    "year": null,
+    "type": "PDF",
+    "size": "6.2 MB",
+    "date": null,
+    "url": "/documents/school-building-1.pdf",
+    "sourceFile": "School Building(1).pdf"
+  },
+  {
+    "id": 15,
+    "title": "पिण्याच्या पाण्याची RO + UV सुविधा",
+    "category": "परिसर",
+    "year": null,
+    "type": "PDF",
+    "size": "6.3 MB",
+    "date": null,
+    "url": "/documents/water-filter.pdf",
+    "sourceFile": "Water Filter.pdf"
+  },
+  {
+    "id": 16,
+    "title": "क्रीडांगण",
+    "category": "क्रीडा",
+    "year": null,
+    "type": "PDF",
+    "size": "6.2 MB",
+    "date": null,
+    "url": "/documents/playground.pdf",
+    "sourceFile": "playground.pdf"
+  },
+  {
+    "id": 17,
+    "title": "वृक्षारोपण व हिरवाई",
+    "category": "पर्यावरण",
+    "year": null,
+    "type": "PDF",
+    "size": "6.6 MB",
+    "date": null,
+    "url": "/documents/tree-implantation.pdf",
+    "sourceFile": "tree implantation.pdf"
+  },
+  {
+    "id": 18,
+    "title": "स्वच्छतागृह व स्नानगृह",
+    "category": "परिसर",
+    "year": null,
+    "type": "PDF",
+    "size": "6.3 MB",
+    "date": null,
+    "url": "/documents/washroom.pdf",
+    "sourceFile": "washroom.pdf"
+  }
+];

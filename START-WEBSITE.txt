@@ -1,0 +1,14 @@
+KBN Marathi Website
+
+IMPORTANT: Do not double-click index.html. Vite/React needs a local development server.
+
+Recommended:
+1. Install Node.js 20+
+2. Double-click START-WEBSITE.bat
+OR
+3. Open this folder in VS Code
+4. Run: npm install
+5. Run: npm run dev
+6. Open: http://localhost:5173/
+
+If Chrome shows a white screen when index.html is opened directly, that is expected because the React modules are not being served by a web server.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+      <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#183c60"/><stop offset="1" stop-color="#12355b"/></linearGradient></defs>
+      <rect width="1600" height="1000" fill="url(#g)"/>
+      <circle cx="1280" cy="180" r="260" fill="white" opacity=".07"/>
+      <circle cx="220" cy="860" r="340" fill="white" opacity=".05"/>
+      <rect x="120" y="150" width="1360" height="700" rx="34" fill="white" opacity=".06" stroke="white" stroke-opacity=".18"/>
+      <text x="140" y="690" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="white">EVENTS</text>
+      <text x="140" y="760" font-family="Arial, sans-serif" font-size="32" fill="white" opacity=".78">Annual gathering</text>
+    </svg>

@@ -1,0 +1,20 @@
+export const institution = {
+  name: "के. बी. एन. माध्यमिक आश्रमशाळा",
+  shortName: "के. बी. एन.",
+  tagline: "शिक्षण आणि सेवा",
+  type: "शैक्षणिक संस्था",
+  educationRange: "इयत्ता १ ली ते १२ वी",
+  location: "नागणहळ्ळी, ता. अक्कलकोट, जि. सोलापूर, महाराष्ट्र",
+  established: "१९८३",
+  students: "—",
+  faculty: "१६",
+  programs: "१ ली–१२ वी",
+  accreditation: "राज्यस्तरीय अभ्यासक्रम • माध्यम : मराठी",
+  phone: "९४२२६४८२४७",
+  email: "kbnhighschoolnagnalli@gmail.com",
+  address: "के. बी. एन. माध्यमिक आश्रमशाळा, नागणहळ्ळी, ता. अक्कलकोट, जि. सोलापूर, महाराष्ट्र",
+  coordinates: "१७.५००१०२° N, ७६.२१८९१° E",
+  registration: "श्री साईबाबा तरुण मंडळ, अक्कलकोट — नोंदणी क्र. F 999, दि. १३/०१/१९८३",
+  heroImage: "/images/institution-building.webp",
+  logo: "/images/institution-logo.webp"
+};
